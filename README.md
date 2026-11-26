@@ -5,7 +5,7 @@
 Це основа проєкту **«Створення програмного комплексу адаптивної стеганографії в графічних контейнерах та його інтеграція у веб-застосунок VestraNode»**.
 
 - Сайт і веб-інтерфейс: **https://vn.raimex.space**
-- Автори: Raimex Team, Подгорський Костянтин Олександрович
+- Автори: Raimex, Подгорський Костянтин Олександрович
 
 ## Дві версії методу
 
@@ -87,7 +87,7 @@ print(text.decode("utf-8"))
 
 ## Ліцензія
 
-MIT. Повний текст у файлі [LICENSE](LICENSE). Автор: Raimex Team, Подгорський Костянтин Олександрович.
+MIT. Повний текст у файлі [LICENSE](LICENSE). Автор: Raimex, Подгорський Костянтин Олександрович.
 
 ## Обмеження
 
@@ -101,4 +101,4 @@ MIT. Повний текст у файлі [LICENSE](LICENSE). Автор: Raime
 
 **Chunky** is a Python library for adaptive image steganography. It splits an image into square chunks, estimates the noise of each chunk (pixel vs. prediction from its four neighbours) and writes the hidden bits into the noisiest chunks first, so changes are masked by natural noise. Two versions are included: `SChunky` (reference) and `ChunkyV1.1` (LSB matching with ±1 changes toward lower noise and a built-in self-check). Use lossless containers (PNG); JPEG re-compression destroys the payload. Everything runs offline. Web UI: https://vn.raimex.space
 
-Authors: Raimex Team, Kostiantyn Podhorskyi. License: MIT.
+Authors: Raimex, Kostiantyn Podhorskyi. License: MIT.
